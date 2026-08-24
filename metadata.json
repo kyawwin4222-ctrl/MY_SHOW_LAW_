@@ -1,0 +1,6 @@
+{
+  "name": "Myanmar Law Sections",
+  "description": "An interactive explorer and AI assistant for Myanmar Law Sections (ဥပဒေဆိုင်ရာပုဒ်မများ), featuring quick search, categories, bookmarks, and Gemini AI explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
